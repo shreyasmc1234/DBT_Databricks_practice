@@ -2,7 +2,7 @@ version: 2
 
 sources:
   - name: source
-    database: dbt_tutor_dev  
+    database: dbt_tutor_dev 
     schema: source  
     tables:
       - name: fact_sales
