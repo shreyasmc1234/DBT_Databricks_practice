@@ -1,0 +1,19 @@
+shreyas_dbt:
+  outputs:
+    dev:
+      catalog: dbt_tutor_dev
+      host: dbc-e9db9743-6ff1.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/c704067126f8c10c
+      schema: default
+      threads: 1
+      token: 
+      type: databricks
+    prod:
+      catalog: dbt_tutorial_prod
+      host: dbc-e9db9743-6ff1.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/c704067126f8c10c
+      schema: default
+      threads: 1
+      token: 
+      type: databricks
+  target: prod
