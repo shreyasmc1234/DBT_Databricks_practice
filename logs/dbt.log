@@ -83,3 +83,18 @@ Happy modeling!
 [0m20:49:46.009657 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001204C103140>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001204BB03DD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001204BB03E30>]}
 [0m20:49:46.009657 [debug] [MainThread]: Flushing usage events
 [0m20:49:47.645161 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:46:43.677371 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000251BA9D90D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000251B99945C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000251B99946B0>]}
+
+
+============================== 21:46:43.681813 | 4cb21f43-0170-42ae-8e59-7e88cb209bed ==============================
+[0m21:46:43.681813 [info ] [MainThread]: Running with dbt=1.10.13
+[0m21:46:43.682893 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'no_print': 'None', 'write_json': 'True', 'log_format': 'default', 'invocation_command': 'dbt test', 'warn_error': 'None', 'indirect_selection': 'eager', 'partial_parse': 'True', 'log_path': 'logs', 'send_anonymous_usage_stats': 'True', 'fail_fast': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'version_check': 'True', 'use_experimental_parser': 'False', 'introspect': 'True', 'quiet': 'False', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'profiles_dir': 'C:\\Users\\shrey\\.dbt', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None'}
+[0m21:46:43.682893 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path D:\VS Code\DBT_Tutor_final\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m21:46:43.683898 [debug] [MainThread]: Command `dbt test` failed at 21:46:43.683898 after 0.24 seconds
+[0m21:46:43.683898 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000251BAB5D880>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000251B99946B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000251B99945C0>]}
+[0m21:46:43.683898 [debug] [MainThread]: Flushing usage events
+[0m21:46:46.676057 [debug] [MainThread]: An error was encountered while trying to flush usage events
